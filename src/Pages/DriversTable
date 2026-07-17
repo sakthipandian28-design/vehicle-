@@ -1,0 +1,26 @@
+<div className="container-fluid mt-4">
+  <div className="row">
+
+    <div className="col-lg-7">
+      <DriverTable />
+    </div>
+
+    <div className="col-lg-5">
+      <FuelChart />
+    </div>
+
+  </div>
+</div>
+<div className="container-fluid mt-4">
+  <div className="row">
+
+    <div className="col-lg-6">
+      <TravelReport />
+    </div>
+
+    <div className="col-lg-6">
+      <FuelReport />
+    </div>
+
+  </div>
+</div>

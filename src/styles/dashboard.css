@@ -1,0 +1,19 @@
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+.dashboard{
+  display:flex;
+  min-height:100vh;
+  background:#f4f6f9;
+}
+
+.main-content{
+  flex:1;
+  margin-left:250px;
+  padding:20px;
+}

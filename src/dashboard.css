@@ -1,0 +1,22 @@
+
+body{
+    background:#f4f7fc;
+}
+
+.dashboard{
+    display:flex;
+}
+
+.main-content{
+    flex:1;
+    margin-left:250px;
+    padding:20px;
+}
+
+.card-box{
+    border-radius:10px;
+    color:white;
+    padding:20px;
+    font-size:18px;
+    font-weight:bold;
+}

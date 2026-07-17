@@ -1,0 +1,31 @@
+
+.navbar{
+    height:70px;
+    background:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 25px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    margin-bottom:20px;
+}
+
+.search-box input{
+    width:300px;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    outline:none;
+}
+
+.nav-right{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    font-size:18px;
+}
+
+.profile{
+    font-weight:bold;
+}

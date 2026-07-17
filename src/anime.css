@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+/* Full page */
+.page-wrapper {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Road background */
+.bg-road {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(180deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  overflow: hidden;
+}
+
+/* Horizontal road strip */
+.road-strip {
+  position: absolute;
+  bottom: 20%;
+  width: 100%;
+  height: 80px;
+  background: #222;
+  border-top: 4px dashed rgba(255,255,255,0.3);
+  border-bottom: 4px dashed rgba(255,255,255,0.3);
+}
+
+/* Moving cars */
+.car {
+  position: absolute;
+  font-size: 36px;
+  bottom: calc(20% + 20px);
+  animation: drive linear infinite;
+  white-space: nowrap;
+}
+
+.car-1 { animation-duration: 8s;  animation-delay: 0s;   font-size: 32px; }
+.car-2 { animation-duration: 11s; animation-delay: 2s;   font-size: 28px; bottom: calc(20% + 28px); }
+.car-3 { animation-duration: 7s;  animation-delay: 4s;   font-size: 36px; }
+.car-4 { animation-duration: 13s; animation-delay: 1s;   font-size: 30px; bottom: calc(20% + 22px); }
+.car-5 { animation-duration: 9s;  animation-delay: 5s;   font-size: 34px; }
+.car-6 { animation-duration: 10s; animation-delay: 3s;   font-size: 28px; bottom: calc(20% + 30px); }
+
+@keyframes drive {
+  0%   { left: -80px;  opacity: 0; }
+  5%   { opacity: 1; }
+  95%  { opacity: 1; }
+  100% { left: 110vw; opacity: 0; }
+}
+
+/* Login card */
+.login-card {
+  position: relative;
+  z-index: 10;
+  width: 400px;
+  padding: 36px 32px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+.vms-logo {
+  text-align: center;
+  font-size: 44px;
+  margin-bottom: 4px;
+}
+
+.vms-title {
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: #f0a500;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.login-card h2 {
+  color: #fff;
+  font-size: 22px;
+  text-align: center;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+
+.login-card label {
+  color: #aaa;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 6px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  color: #fff;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+.login-card input:focus {
+  border-color: #f0a500;
+  box-shadow: 0 0 10px rgba(240, 165, 0, 0.3);
+}
+
+.login-card button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  background: linear-gradient(90deg, #f0a500, #e05c00);
+  color: #fff;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.login-card button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(240, 165, 0, 0.5);
+}
+
+.login-card p {
+  color: #888;
+  text-align: center;
+  margin-top: 16px;
+  font-size: 13px;
+}
+.login-card p a {
+  color: #f0a500;
+  text-decoration: none;
+  font-weight: bold;
+}
+.login-card p a:hover {
+  color: #fff;
+}
+
+.field-group {
+  margin-bottom: 16px;
+}
